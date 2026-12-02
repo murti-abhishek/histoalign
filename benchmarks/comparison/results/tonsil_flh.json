@@ -1,0 +1,86 @@
+{
+ "label": "tonsil_flh",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.3956480264370536,
+   "p90_um": 0.7915483229287357,
+   "n_squares": 1463,
+   "n_squares_chance": 44,
+   "systematic_um": 0.34285395825799836
+  },
+  "centre": {
+   "median_um": 0.4523688926582353,
+   "p90_um": 0.8473905333776246,
+   "n_squares": 1463,
+   "n_squares_chance": 44,
+   "systematic_um": 0.4158992425361142
+  },
+  "n_matched": 437523,
+  "n_nuclei": 864388,
+  "best": {
+   "median_um": 0.3956480264370536,
+   "p90_um": 0.7915483229287357,
+   "n_squares": 1463,
+   "n_squares_chance": 44,
+   "systematic_um": 0.34285395825799836
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.27377592442149357,
+ "pharaoh_vs_10x_um": 0.7680049779757158,
+ "ours_vs_10x_um": 0.6508387400962604,
+ "ours_vs_pharaoh_um": 0.28217194069554197,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.2226376994972033,
+   "p90_um": 0.4810584771696694,
+   "n_squares": 1463,
+   "n_squares_chance": 43,
+   "systematic_um": 0.09211202576535493
+  },
+  "centre": {
+   "median_um": 0.3296069192487232,
+   "p90_um": 0.5999245894839332,
+   "n_squares": 1463,
+   "n_squares_chance": 43,
+   "systematic_um": 0.2654340271625054
+  },
+  "n_matched": 438051,
+  "n_nuclei": 864388,
+  "best": {
+   "median_um": 0.2226376994972033,
+   "p90_um": 0.4810584771696694,
+   "n_squares": 1463,
+   "n_squares_chance": 43,
+   "systematic_um": 0.09211202576535493
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.6777194923945138,
+   "p90_um": 1.511033514260474,
+   "n_squares": 1456,
+   "n_squares_chance": 45,
+   "systematic_um": 0.4890906457785748
+  },
+  "centre": {
+   "median_um": 0.6560424635685346,
+   "p90_um": 1.290973101116463,
+   "n_squares": 1456,
+   "n_squares_chance": 45,
+   "systematic_um": 0.303280990686075
+  },
+  "n_matched": 434410,
+  "n_nuclei": 864388,
+  "best": {
+   "median_um": 0.6560424635685346,
+   "p90_um": 1.290973101116463,
+   "n_squares": 1456,
+   "n_squares_chance": 45,
+   "systematic_um": 0.303280990686075
+  }
+ },
+ "seconds": 148,
+ "pharaoh_dataset": "human_tonsil_follicular_lymphoid_hyperplasia"
+}

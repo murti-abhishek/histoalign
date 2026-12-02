@@ -1,0 +1,86 @@
+{
+ "label": "breast_5k",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.3646706575396132,
+   "p90_um": 0.6635179747448064,
+   "n_squares": 2748,
+   "n_squares_chance": 1,
+   "systematic_um": 0.2861828321715821
+  },
+  "centre": {
+   "median_um": 0.322335952780857,
+   "p90_um": 0.5858202753103012,
+   "n_squares": 2748,
+   "n_squares_chance": 1,
+   "systematic_um": 0.1842236559649432
+  },
+  "n_matched": 454318,
+  "n_nuclei": 701534,
+  "best": {
+   "median_um": 0.322335952780857,
+   "p90_um": 0.5858202753103012,
+   "n_squares": 2748,
+   "n_squares_chance": 1,
+   "systematic_um": 0.1842236559649432
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.2738203868320181,
+ "pharaoh_vs_10x_um": 0.3294731641436344,
+ "ours_vs_10x_um": 0.2575353275949467,
+ "ours_vs_pharaoh_um": 0.2863483843555737,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.27476228483945864,
+   "p90_um": 0.4821219343852679,
+   "n_squares": 2749,
+   "n_squares_chance": 1,
+   "systematic_um": 0.12519155079301167
+  },
+  "centre": {
+   "median_um": 0.3690125259423645,
+   "p90_um": 0.5832334664679755,
+   "n_squares": 2749,
+   "n_squares_chance": 1,
+   "systematic_um": 0.27792995002457077
+  },
+  "n_matched": 454820,
+  "n_nuclei": 701534,
+  "best": {
+   "median_um": 0.27476228483945864,
+   "p90_um": 0.4821219343852679,
+   "n_squares": 2749,
+   "n_squares_chance": 1,
+   "systematic_um": 0.12519155079301167
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.40200771847865246,
+   "p90_um": 0.6655438160060696,
+   "n_squares": 2747,
+   "n_squares_chance": 1,
+   "systematic_um": 0.08609393348706051
+  },
+  "centre": {
+   "median_um": 0.38188753502915473,
+   "p90_um": 0.7877587554065789,
+   "n_squares": 2747,
+   "n_squares_chance": 1,
+   "systematic_um": 0.23366437596142106
+  },
+  "n_matched": 454341,
+  "n_nuclei": 701534,
+  "best": {
+   "median_um": 0.38188753502915473,
+   "p90_um": 0.7877587554065789,
+   "n_squares": 2747,
+   "n_squares_chance": 1,
+   "systematic_um": 0.23366437596142106
+  }
+ },
+ "seconds": 224,
+ "pharaoh_dataset": "human_breast_cancer_5k"
+}

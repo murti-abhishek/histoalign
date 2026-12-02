@@ -1,0 +1,86 @@
+{
+ "label": "breast_rep1",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.6157846057728018,
+   "p90_um": 1.0740126248141835,
+   "n_squares": 840,
+   "n_squares_chance": 0,
+   "systematic_um": 0.12370394229093748
+  },
+  "centre": {
+   "median_um": 0.616461193056385,
+   "p90_um": 1.0803186169051036,
+   "n_squares": 840,
+   "n_squares_chance": 0,
+   "systematic_um": 0.17833758611696487
+  },
+  "n_matched": 115640,
+  "n_nuclei": 167780,
+  "best": {
+   "median_um": 0.6157846057728018,
+   "p90_um": 1.0740126248141835,
+   "n_squares": 840,
+   "n_squares_chance": 0,
+   "systematic_um": 0.12370394229093748
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.363788,
+ "pharaoh_vs_10x_um": 0.647780611943355,
+ "ours_vs_10x_um": 0.50184194757061,
+ "ours_vs_pharaoh_um": 0.2708371698026722,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.6288306331460705,
+   "p90_um": 1.0333896010381962,
+   "n_squares": 840,
+   "n_squares_chance": 0,
+   "systematic_um": 0.10897544564954448
+  },
+  "centre": {
+   "median_um": 0.6752278819496518,
+   "p90_um": 1.1667272297695317,
+   "n_squares": 840,
+   "n_squares_chance": 0,
+   "systematic_um": 0.36450667566802364
+  },
+  "n_matched": 115702,
+  "n_nuclei": 167780,
+  "best": {
+   "median_um": 0.6288306331460705,
+   "p90_um": 1.0333896010381962,
+   "n_squares": 840,
+   "n_squares_chance": 0,
+   "systematic_um": 0.10897544564954448
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.7818083825110149,
+   "p90_um": 1.326335112874183,
+   "n_squares": 841,
+   "n_squares_chance": 0,
+   "systematic_um": 0.4412762268386276
+  },
+  "centre": {
+   "median_um": 0.9614335852196306,
+   "p90_um": 1.5821888973321163,
+   "n_squares": 841,
+   "n_squares_chance": 0,
+   "systematic_um": 0.7385148327552239
+  },
+  "n_matched": 114928,
+  "n_nuclei": 167780,
+  "best": {
+   "median_um": 0.7818083825110149,
+   "p90_um": 1.326335112874183,
+   "n_squares": 841,
+   "n_squares_chance": 0,
+   "systematic_um": 0.4412762268386276
+  }
+ },
+ "seconds": 80,
+ "pharaoh_dataset": "human_breast_cancer_s1r1"
+}

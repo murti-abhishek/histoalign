@@ -1,0 +1,86 @@
+{
+ "label": "cervix_5k",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.2727528909738898,
+   "p90_um": 0.46446018030185027,
+   "n_squares": 2576,
+   "n_squares_chance": 0,
+   "systematic_um": 0.21284410485283817
+  },
+  "centre": {
+   "median_um": 0.3145136028148493,
+   "p90_um": 0.5080291390305882,
+   "n_squares": 2576,
+   "n_squares_chance": 0,
+   "systematic_um": 0.262191200391941
+  },
+  "n_matched": 572633,
+  "n_nuclei": 839631,
+  "best": {
+   "median_um": 0.2727528909738898,
+   "p90_um": 0.46446018030185027,
+   "n_squares": 2576,
+   "n_squares_chance": 0,
+   "systematic_um": 0.21284410485283817
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.27381448320663265,
+ "pharaoh_vs_10x_um": 0.7900101430156671,
+ "ours_vs_10x_um": 0.789850044924955,
+ "ours_vs_pharaoh_um": 0.14159509695664507,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.2137644552050593,
+   "p90_um": 0.38884069706557417,
+   "n_squares": 2576,
+   "n_squares_chance": 0,
+   "systematic_um": 0.13334993163596215
+  },
+  "centre": {
+   "median_um": 0.35525641873915925,
+   "p90_um": 0.5328223963823767,
+   "n_squares": 2576,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3133634572633519
+  },
+  "n_matched": 572891,
+  "n_nuclei": 839631,
+  "best": {
+   "median_um": 0.2137644552050593,
+   "p90_um": 0.38884069706557417,
+   "n_squares": 2576,
+   "n_squares_chance": 0,
+   "systematic_um": 0.13334993163596215
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.862587883965017,
+   "p90_um": 1.5897457519702756,
+   "n_squares": 2577,
+   "n_squares_chance": 0,
+   "systematic_um": 0.8639996619804248
+  },
+  "centre": {
+   "median_um": 1.0009235756708026,
+   "p90_um": 1.7420590715316102,
+   "n_squares": 2577,
+   "n_squares_chance": 0,
+   "systematic_um": 1.0111176794249568
+  },
+  "n_matched": 561358,
+  "n_nuclei": 839631,
+  "best": {
+   "median_um": 0.862587883965017,
+   "p90_um": 1.5897457519702756,
+   "n_squares": 2577,
+   "n_squares_chance": 0,
+   "systematic_um": 0.8639996619804248
+  }
+ },
+ "seconds": 171,
+ "pharaoh_dataset": "human_cervical_cancer"
+}

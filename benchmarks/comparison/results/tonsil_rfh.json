@@ -1,0 +1,86 @@
+{
+ "label": "tonsil_rfh",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.4484683690236554,
+   "p90_um": 0.8959605557200397,
+   "n_squares": 1636,
+   "n_squares_chance": 94,
+   "systematic_um": 0.4036733037580983
+  },
+  "centre": {
+   "median_um": 0.5374076122622791,
+   "p90_um": 0.9810810569184992,
+   "n_squares": 1636,
+   "n_squares_chance": 94,
+   "systematic_um": 0.502889384201768
+  },
+  "n_matched": 696018,
+  "n_nuclei": 1349620,
+  "best": {
+   "median_um": 0.4484683690236554,
+   "p90_um": 0.8959605557200397,
+   "n_squares": 1636,
+   "n_squares_chance": 94,
+   "systematic_um": 0.4036733037580983
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.273774842703216,
+ "pharaoh_vs_10x_um": 0.4451382121265184,
+ "ours_vs_10x_um": 0.3500574218651602,
+ "ours_vs_pharaoh_um": 0.28351429611722134,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.2429913480532907,
+   "p90_um": 0.5195711425900242,
+   "n_squares": 1636,
+   "n_squares_chance": 87,
+   "systematic_um": 0.1674739616424725
+  },
+  "centre": {
+   "median_um": 0.40302475103597,
+   "p90_um": 0.6966017880787636,
+   "n_squares": 1636,
+   "n_squares_chance": 87,
+   "systematic_um": 0.36839143488266235
+  },
+  "n_matched": 696817,
+  "n_nuclei": 1349620,
+  "best": {
+   "median_um": 0.2429913480532907,
+   "p90_um": 0.5195711425900242,
+   "n_squares": 1636,
+   "n_squares_chance": 87,
+   "systematic_um": 0.1674739616424725
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.3595048013981576,
+   "p90_um": 0.6523188559674686,
+   "n_squares": 1636,
+   "n_squares_chance": 85,
+   "systematic_um": 0.26674480456753413
+  },
+  "centre": {
+   "median_um": 0.3078407619444129,
+   "p90_um": 0.5582006026627249,
+   "n_squares": 1636,
+   "n_squares_chance": 85,
+   "systematic_um": 0.15261067853670462
+  },
+  "n_matched": 696425,
+  "n_nuclei": 1349620,
+  "best": {
+   "median_um": 0.3078407619444129,
+   "p90_um": 0.5582006026627249,
+   "n_squares": 1636,
+   "n_squares_chance": 85,
+   "systematic_um": 0.15261067853670462
+  }
+ },
+ "seconds": 186,
+ "pharaoh_dataset": "human_tonsil_reactive_follicular_hyperplasia"
+}

@@ -1,0 +1,86 @@
+{
+ "label": "liver_cancer",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.3019681225206535,
+   "p90_um": 0.5112105317183456,
+   "n_squares": 666,
+   "n_squares_chance": 0,
+   "systematic_um": 0.24037368324942351
+  },
+  "centre": {
+   "median_um": 0.3368905006606152,
+   "p90_um": 0.5296086446797249,
+   "n_squares": 666,
+   "n_squares_chance": 0,
+   "systematic_um": 0.28287809415799336
+  },
+  "n_matched": 116571,
+  "n_nuclei": 162628,
+  "best": {
+   "median_um": 0.3019681225206535,
+   "p90_um": 0.5112105317183456,
+   "n_squares": 666,
+   "n_squares_chance": 0,
+   "systematic_um": 0.24037368324942351
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.27376216714034557,
+ "pharaoh_vs_10x_um": 0.930364621361494,
+ "ours_vs_10x_um": 0.8134567141833665,
+ "ours_vs_pharaoh_um": 0.22273393086773038,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.20654667713693015,
+   "p90_um": 0.3935981033966969,
+   "n_squares": 666,
+   "n_squares_chance": 0,
+   "systematic_um": 0.14245183305851486
+  },
+  "centre": {
+   "median_um": 0.3777806418388078,
+   "p90_um": 0.5773576669890612,
+   "n_squares": 666,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3510434590789729
+  },
+  "n_matched": 116808,
+  "n_nuclei": 162628,
+  "best": {
+   "median_um": 0.20654667713693015,
+   "p90_um": 0.3935981033966969,
+   "n_squares": 666,
+   "n_squares_chance": 0,
+   "systematic_um": 0.14245183305851486
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.8178127523573108,
+   "p90_um": 1.490418900749213,
+   "n_squares": 665,
+   "n_squares_chance": 0,
+   "systematic_um": 0.7882073733517163
+  },
+  "centre": {
+   "median_um": 1.0055265834437281,
+   "p90_um": 1.7306131243613054,
+   "n_squares": 665,
+   "n_squares_chance": 0,
+   "systematic_um": 1.0268624570925604
+  },
+  "n_matched": 115347,
+  "n_nuclei": 162628,
+  "best": {
+   "median_um": 0.8178127523573108,
+   "p90_um": 1.490418900749213,
+   "n_squares": 665,
+   "n_squares_chance": 0,
+   "systematic_um": 0.7882073733517163
+  }
+ },
+ "seconds": 53,
+ "pharaoh_dataset": "human_liver_cancer"
+}

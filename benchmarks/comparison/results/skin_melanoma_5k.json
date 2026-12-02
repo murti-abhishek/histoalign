@@ -1,0 +1,86 @@
+{
+ "label": "skin_melanoma_5k",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.4008942523868853,
+   "p90_um": 0.6100357686161315,
+   "n_squares": 406,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3258657258242295
+  },
+  "centre": {
+   "median_um": 0.3838596527609235,
+   "p90_um": 0.6542448579442723,
+   "n_squares": 406,
+   "n_squares_chance": 0,
+   "systematic_um": 0.32577235803182086
+  },
+  "n_matched": 76241,
+  "n_nuclei": 111719,
+  "best": {
+   "median_um": 0.3838596527609235,
+   "p90_um": 0.6542448579442723,
+   "n_squares": 406,
+   "n_squares_chance": 0,
+   "systematic_um": 0.32577235803182086
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.2737769259276273,
+ "pharaoh_vs_10x_um": 0.5638979373154278,
+ "ours_vs_10x_um": 0.40062088170717913,
+ "ours_vs_pharaoh_um": 0.30557480841316154,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.23783967312714746,
+   "p90_um": 0.4231058224159496,
+   "n_squares": 407,
+   "n_squares_chance": 0,
+   "systematic_um": 0.1766184859000362
+  },
+  "centre": {
+   "median_um": 0.42346995207514004,
+   "p90_um": 0.6186748811918881,
+   "n_squares": 407,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3795293991167825
+  },
+  "n_matched": 76315,
+  "n_nuclei": 111719,
+  "best": {
+   "median_um": 0.23783967312714746,
+   "p90_um": 0.4231058224159496,
+   "n_squares": 407,
+   "n_squares_chance": 0,
+   "systematic_um": 0.1766184859000362
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.4487406663244881,
+   "p90_um": 1.2226915381351604,
+   "n_squares": 407,
+   "n_squares_chance": 0,
+   "systematic_um": 0.11137239584784926
+  },
+  "centre": {
+   "median_um": 0.5446174248206966,
+   "p90_um": 1.0409741484279587,
+   "n_squares": 407,
+   "n_squares_chance": 0,
+   "systematic_um": 0.15921270158940476
+  },
+  "n_matched": 75836,
+  "n_nuclei": 111719,
+  "best": {
+   "median_um": 0.4487406663244881,
+   "p90_um": 1.2226915381351604,
+   "n_squares": 407,
+   "n_squares_chance": 0,
+   "systematic_um": 0.11137239584784926
+  }
+ },
+ "seconds": 45,
+ "pharaoh_dataset": "human_skin_melanoma"
+}

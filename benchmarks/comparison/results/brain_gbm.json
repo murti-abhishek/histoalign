@@ -1,0 +1,86 @@
+{
+ "label": "brain_gbm",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.42491262083625747,
+   "p90_um": 0.6960084626599059,
+   "n_squares": 2285,
+   "n_squares_chance": 0,
+   "systematic_um": 0.26252946634665836
+  },
+  "centre": {
+   "median_um": 0.3747523674840454,
+   "p90_um": 0.760386462562552,
+   "n_squares": 2285,
+   "n_squares_chance": 0,
+   "systematic_um": 0.269385835803279
+  },
+  "n_matched": 515605,
+  "n_nuclei": 818127,
+  "best": {
+   "median_um": 0.3747523674840454,
+   "p90_um": 0.760386462562552,
+   "n_squares": 2285,
+   "n_squares_chance": 0,
+   "systematic_um": 0.269385835803279
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.27377503961492394,
+ "pharaoh_vs_10x_um": 0.4547593694003369,
+ "ours_vs_10x_um": 0.36253545986099756,
+ "ours_vs_pharaoh_um": 0.2951358272701717,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.29599147541486076,
+   "p90_um": 0.6174432226604367,
+   "n_squares": 2285,
+   "n_squares_chance": 0,
+   "systematic_um": 0.1159403275399883
+  },
+  "centre": {
+   "median_um": 0.39780413751376537,
+   "p90_um": 0.8001947548505324,
+   "n_squares": 2285,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3403906349531865
+  },
+  "n_matched": 516337,
+  "n_nuclei": 818127,
+  "best": {
+   "median_um": 0.29599147541486076,
+   "p90_um": 0.6174432226604367,
+   "n_squares": 2285,
+   "n_squares_chance": 0,
+   "systematic_um": 0.1159403275399883
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.4536456427069087,
+   "p90_um": 0.9696773248837667,
+   "n_squares": 2285,
+   "n_squares_chance": 0,
+   "systematic_um": 0.23473793116157254
+  },
+  "centre": {
+   "median_um": 0.579133735175637,
+   "p90_um": 1.1412171442023096,
+   "n_squares": 2285,
+   "n_squares_chance": 0,
+   "systematic_um": 0.4690405334802996
+  },
+  "n_matched": 514630,
+  "n_nuclei": 818127,
+  "best": {
+   "median_um": 0.4536456427069087,
+   "p90_um": 0.9696773248837667,
+   "n_squares": 2285,
+   "n_squares_chance": 0,
+   "systematic_um": 0.23473793116157254
+  }
+ },
+ "seconds": 168,
+ "pharaoh_dataset": "human_brain_cancer"
+}

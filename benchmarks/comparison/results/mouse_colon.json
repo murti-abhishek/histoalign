@@ -1,0 +1,86 @@
+{
+ "label": "mouse_colon",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.41316344337680344,
+   "p90_um": 0.783487903357682,
+   "n_squares": 686,
+   "n_squares_chance": 0,
+   "systematic_um": 0.4120822470989966
+  },
+  "centre": {
+   "median_um": 0.5060435411232881,
+   "p90_um": 0.8172121657528706,
+   "n_squares": 686,
+   "n_squares_chance": 0,
+   "systematic_um": 0.4801375609092563
+  },
+  "n_matched": 126326,
+  "n_nuclei": 218740,
+  "best": {
+   "median_um": 0.41316344337680344,
+   "p90_um": 0.783487903357682,
+   "n_squares": 686,
+   "n_squares_chance": 0,
+   "systematic_um": 0.4120822470989966
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.2737708996214539,
+ "pharaoh_vs_10x_um": 0.5221632815958095,
+ "ours_vs_10x_um": 0.4157356760666257,
+ "ours_vs_pharaoh_um": 0.3030877213041929,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.3774635725013831,
+   "p90_um": 0.5548419020509884,
+   "n_squares": 687,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3165403590735857
+  },
+  "centre": {
+   "median_um": 0.5603047355684995,
+   "p90_um": 0.747078914967688,
+   "n_squares": 687,
+   "n_squares_chance": 0,
+   "systematic_um": 0.5149942655778424
+  },
+  "n_matched": 126484,
+  "n_nuclei": 218740,
+  "best": {
+   "median_um": 0.3774635725013831,
+   "p90_um": 0.5548419020509884,
+   "n_squares": 687,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3165403590735857
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.6777022225809495,
+   "p90_um": 1.074475422462305,
+   "n_squares": 685,
+   "n_squares_chance": 0,
+   "systematic_um": 0.5092437095108486
+  },
+  "centre": {
+   "median_um": 0.8909172079976494,
+   "p90_um": 1.301974751405829,
+   "n_squares": 685,
+   "n_squares_chance": 0,
+   "systematic_um": 0.7476792480411331
+  },
+  "n_matched": 125775,
+  "n_nuclei": 218740,
+  "best": {
+   "median_um": 0.6777022225809495,
+   "p90_um": 1.074475422462305,
+   "n_squares": 685,
+   "n_squares_chance": 0,
+   "systematic_um": 0.5092437095108486
+  }
+ },
+ "seconds": 69,
+ "pharaoh_dataset": "mouse_colon"
+}

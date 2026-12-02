@@ -1,0 +1,86 @@
+{
+ "label": "prostate_5k",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.33860078450989584,
+   "p90_um": 0.6254819529335732,
+   "n_squares": 926,
+   "n_squares_chance": 0,
+   "systematic_um": 0.21914472094636545
+  },
+  "centre": {
+   "median_um": 0.40837155880380116,
+   "p90_um": 0.7568416529836703,
+   "n_squares": 926,
+   "n_squares_chance": 0,
+   "systematic_um": 0.33964484438424253
+  },
+  "n_matched": 131371,
+  "n_nuclei": 191544,
+  "best": {
+   "median_um": 0.33860078450989584,
+   "p90_um": 0.6254819529335732,
+   "n_squares": 926,
+   "n_squares_chance": 0,
+   "systematic_um": 0.21914472094636545
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.27377172239210235,
+ "pharaoh_vs_10x_um": 0.42434495101335984,
+ "ours_vs_10x_um": 0.2783494008953514,
+ "ours_vs_pharaoh_um": 0.2035927084675939,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.3155194398650019,
+   "p90_um": 0.5721896791387472,
+   "n_squares": 925,
+   "n_squares_chance": 0,
+   "systematic_um": 0.15883568657423097
+  },
+  "centre": {
+   "median_um": 0.4575262578315639,
+   "p90_um": 0.7814593277074223,
+   "n_squares": 925,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3826854035210955
+  },
+  "n_matched": 131471,
+  "n_nuclei": 191544,
+  "best": {
+   "median_um": 0.3155194398650019,
+   "p90_um": 0.5721896791387472,
+   "n_squares": 925,
+   "n_squares_chance": 0,
+   "systematic_um": 0.15883568657423097
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.3423654118414857,
+   "p90_um": 0.5584867116705625,
+   "n_squares": 926,
+   "n_squares_chance": 0,
+   "systematic_um": 0.1799762084368181
+  },
+  "centre": {
+   "median_um": 0.4480613440826788,
+   "p90_um": 0.7490780490396097,
+   "n_squares": 926,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3760539064627495
+  },
+  "n_matched": 131428,
+  "n_nuclei": 191544,
+  "best": {
+   "median_um": 0.3423654118414857,
+   "p90_um": 0.5584867116705625,
+   "n_squares": 926,
+   "n_squares_chance": 0,
+   "systematic_um": 0.1799762084368181
+  }
+ },
+ "seconds": 81,
+ "pharaoh_dataset": "human_prostate_adenocarcinoma"
+}

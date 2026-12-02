@@ -1,0 +1,86 @@
+{
+ "label": "heart",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.34838188267420267,
+   "p90_um": 0.5331800040449907,
+   "n_squares": 355,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3076938239003373
+  },
+  "centre": {
+   "median_um": 0.3779904233085921,
+   "p90_um": 0.5684618496048072,
+   "n_squares": 355,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3410494144385903
+  },
+  "n_matched": 22158,
+  "n_nuclei": 26366,
+  "best": {
+   "median_um": 0.34838188267420267,
+   "p90_um": 0.5331800040449907,
+   "n_squares": 355,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3076938239003373
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.2737714825141721,
+ "pharaoh_vs_10x_um": 0.34889937960141537,
+ "ours_vs_10x_um": 0.2758650043240862,
+ "ours_vs_pharaoh_um": 0.24582183484118708,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.22589032930392763,
+   "p90_um": 0.38581184055791184,
+   "n_squares": 355,
+   "n_squares_chance": 0,
+   "systematic_um": 0.14246933798101621
+  },
+  "centre": {
+   "median_um": 0.36257457399140613,
+   "p90_um": 0.5799482923291459,
+   "n_squares": 355,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3390764000787443
+  },
+  "n_matched": 22165,
+  "n_nuclei": 26366,
+  "best": {
+   "median_um": 0.22589032930392763,
+   "p90_um": 0.38581184055791184,
+   "n_squares": 355,
+   "n_squares_chance": 0,
+   "systematic_um": 0.14246933798101621
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.2467742232962533,
+   "p90_um": 0.46489575823859375,
+   "n_squares": 355,
+   "n_squares_chance": 0,
+   "systematic_um": 0.15488996305558972
+  },
+  "centre": {
+   "median_um": 0.22257908061398043,
+   "p90_um": 0.42480640732158625,
+   "n_squares": 355,
+   "n_squares_chance": 0,
+   "systematic_um": 0.09925406999966833
+  },
+  "n_matched": 22149,
+  "n_nuclei": 26366,
+  "best": {
+   "median_um": 0.22257908061398043,
+   "p90_um": 0.42480640732158625,
+   "n_squares": 355,
+   "n_squares_chance": 0,
+   "systematic_um": 0.09925406999966833
+  }
+ },
+ "seconds": 28,
+ "pharaoh_dataset": "human_heart"
+}

@@ -2,7 +2,7 @@
 
 Automatic, sub-micron alignment of a same-section H&E to the Xenium DAPI image, with an accuracy check in microns that needs no hand-placed landmarks.
 
-On a 10x FFPE human kidney (ccRCC) section, the exported affine is off by a median of **0.29 µm** by nucleus matching, against 0.63 µm for 10x's own alignment and 6.4 µm for a SIFT-only fit.
+On 33 public 10x Xenium sections (15 tissues, human and mouse), histoalign's alignment is closer to the H&E than the one 10x ships on all 33: median nucleus offset **0.26 µm** against 0.63 µm. On the 14 of those sections that also appear in PHARAOH's published benchmark, it is closer than PHARAOH on 13 (0.25 µm against 0.36 µm). Details in [Benchmarks](#benchmarks).
 
 > Status: alpha (0.1.0.dev0). The code is the original `register_he_xenium.py` split into a package; a test checks that it reproduces the script's outputs exactly.
 
@@ -42,6 +42,27 @@ ha.qc("histoalign_out", "10x_he_imagealignment.csv", name="10x")   # measure ano
 
 Stages cache to `OUT/cache`, so a run can be resumed or split: `histoalign register --stage refine --pieces 0:6 ...` reruns six regions; `--force` recomputes cached ones. `--threads 1` gives bit-for-bit reproducible runs (SimpleITK's multithreaded sampling otherwise varies by about 1 nm).
 
+### TMA slides
+
+With `--layout auto` (the default) a tissue microarray is detected and each core gets its own fit. Cores are named by their place on the array (A1, B4, ...: row letters from the top, column numbers from the left, as the H&E is scanned); `00_core_map.png` shows the names.
+
+```bash
+histoalign register --xenium xenium_outs --he tma.ome.tif --out tma_out \
+    --core-map cores.csv          # optional: "B4,patient_07" per line; your IDs appear in every output
+    # --cores B4,C7 / --exclude-cores A1   pick cores by label or core-map ID
+```
+
+Every core is scored by the nucleus check (`qc_final_cores.csv`, `05_core_error_map_final.png`). `core_alignments/<core>_imagealignment.csv` holds each core's transform in Xenium Explorer's format: import the whole-slide H&E with one core's file to view that core at its own alignment, and switch cores by importing another file. The H&E image itself is never resampled.
+
+### Many slides
+
+```bash
+histoalign sheet /path/to/xenium_runs samples.csv    # starting sheet: name,xenium,he (fill in the H&E column)
+histoalign batch samples.csv --out batch_out          # --check to only validate inputs; reruns resume
+```
+
+Any option can be a column of the sheet (`layout`, `he_mpp`, `core_map`, ...). `batch_out/` gets one normal run per sample plus `batch_summary.csv` (one row per slide: accuracy, layout, refinement, run time, flags), `batch_cores.csv` (one row per TMA core) and `BATCH_REPORT.md`.
+
 ### Convert an .svs for Xenium Explorer
 
 ```bash
@@ -57,6 +78,8 @@ Level 0 keeps the source's size and pixel grid, so an alignment computed on the 
 | `<he name>_imagealignment.csv` | Exported affine in Xenium Explorer's format (H&E level-0 px → Xenium morphology level-0 px) |
 | `he_to_xenium_global_alignment.csv`, `..._um.csv` | Same matrix, numpy layout; and mapping to Xenium µm |
 | `per_piece_transforms.json` | Each block's or core's own transform |
+| `core_alignments/<core>_imagealignment.csv` | TMA: each core's transform in Xenium Explorer's format |
+| `00_core_map.png`, `qc_final_cores.csv`, `05_core_error_map_final.png` | TMA: core names, and the accuracy of every core |
 | `cells_in_he_coordinates.parquet` | Every Xenium cell centroid in H&E level-0 px |
 | `per_region_alignment_qc.csv` | Per region: refinement accepted, movement, drift from the exported affine, residuals |
 | `qc_final.json`, `qc_final_tiles.csv`, `qc_final_regions.csv` | Nucleus-matching error of the exported affine |
@@ -72,6 +95,16 @@ histoalign compare --manual-dir explorer_alignment/ --reference 10x_he_imagealig
 ```
 
 `explorer_alignment/` holds Xenium Explorer's `matrix.csv` and `keypoints.csv`. It reports error at your keypoints (leave-one-out for the manual fit) and agreement between all transforms at every cell.
+
+## Benchmarks
+
+[`benchmarks/`](benchmarks/README.md) scores histoalign and 10x's shipped alignment on 33 public Xenium sections (Xenium Onboard Analysis 1.0 to 4.0) with the nucleus check: median of section medians 0.26 µm against 0.63 µm, histoalign lower on 33 of 33.
+
+![benchmark](benchmarks/benchmark_dumbbell.png)
+
+[`benchmarks/comparison/`](benchmarks/comparison/README.md) adds [PHARAOH](https://github.com/yaosicong1999/PHARAOH)'s published transforms on the 14 sections both benchmarks share: histoalign 0.25 µm, PHARAOH 0.36 µm, 10x 0.55 µm; histoalign lower than each on 13 of 14 (the exceptions are near ties). The yardstick is histoalign's own nucleus check, not PHARAOH's landmark error; see that README for the caveats.
+
+Both benchmarks ship the scripts to rerun them; they download only the public 10x data they need.
 
 ## Tests
 

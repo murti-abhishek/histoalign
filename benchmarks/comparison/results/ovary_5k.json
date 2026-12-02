@@ -1,0 +1,86 @@
+{
+ "label": "ovary_5k",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.2957361825179341,
+   "p90_um": 0.5164522905542486,
+   "n_squares": 1725,
+   "n_squares_chance": 0,
+   "systematic_um": 0.19813187025132642
+  },
+  "centre": {
+   "median_um": 0.3312761652018248,
+   "p90_um": 0.5433735047702676,
+   "n_squares": 1725,
+   "n_squares_chance": 0,
+   "systematic_um": 0.25820175288100145
+  },
+  "n_matched": 262785,
+  "n_nuclei": 414533,
+  "best": {
+   "median_um": 0.2957361825179341,
+   "p90_um": 0.5164522905542486,
+   "n_squares": 1725,
+   "n_squares_chance": 0,
+   "systematic_um": 0.19813187025132642
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.2738174784591427,
+ "pharaoh_vs_10x_um": 0.311966358381139,
+ "ours_vs_10x_um": 0.24924744908708052,
+ "ours_vs_pharaoh_um": 0.11085705511519499,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.25982649395417395,
+   "p90_um": 0.46225528534401855,
+   "n_squares": 1725,
+   "n_squares_chance": 0,
+   "systematic_um": 0.15865288875033795
+  },
+  "centre": {
+   "median_um": 0.3733650547594256,
+   "p90_um": 0.5753044782850529,
+   "n_squares": 1725,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3097834193133188
+  },
+  "n_matched": 262955,
+  "n_nuclei": 414533,
+  "best": {
+   "median_um": 0.25982649395417395,
+   "p90_um": 0.46225528534401855,
+   "n_squares": 1725,
+   "n_squares_chance": 0,
+   "systematic_um": 0.15865288875033795
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.38517529706779696,
+   "p90_um": 0.8296670642538908,
+   "n_squares": 1725,
+   "n_squares_chance": 0,
+   "systematic_um": 0.16858201189142885
+  },
+  "centre": {
+   "median_um": 0.5109200945996744,
+   "p90_um": 0.8466596632243046,
+   "n_squares": 1725,
+   "n_squares_chance": 0,
+   "systematic_um": 0.3366037799651112
+  },
+  "n_matched": 262543,
+  "n_nuclei": 414533,
+  "best": {
+   "median_um": 0.38517529706779696,
+   "p90_um": 0.8296670642538908,
+   "n_squares": 1725,
+   "n_squares_chance": 0,
+   "systematic_um": 0.16858201189142885
+  }
+ },
+ "seconds": 115,
+ "pharaoh_dataset": "human_ovarian_cancer"
+}

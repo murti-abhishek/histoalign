@@ -34,6 +34,13 @@ diagonals); a square whose real pair count is below 1.33x that chance count is s
   33; heart becomes a tie (0.224 vs 0.220 µm). Column `tenx_median_centre_um`.
 - Registration time on 2 CPUs: median 3.3 min, max 41 min (cervix 5K).
 
+## Against other tools
+
+On the 14 of these sections that also appear in [PHARAOH](https://github.com/yaosicong1999/PHARAOH)'s published
+benchmark, scored with the same nucleus check, histoalign was lower than PHARAOH on 13 and lower than 10x on 13
+(median of section medians 0.25 µm, PHARAOH 0.36 µm, 10x 0.55 µm). Method, caveats and per-section numbers:
+[`comparison/`](comparison/README.md).
+
 ## Notes on individual sections
 
 - **Identity baselines.** Breast IDC/DCIS, ILC (Xenium 1.0.2) and IDC with add-on (1.3.0) ship an H&E already
@@ -52,6 +59,7 @@ diagonals); a square whose real pair count is below 1.33x that chance count is s
 - `results/<section>/`: `REPORT.md`, `metrics.json`, QC summaries for both alignments (`qc_final.json`,
   `qc_ext_10x.json`), per-square QC tables (`*_tiles.csv.gz`), histoalign's exported affine and per-region QC,
   and the 10x matrix scored. Overlay images are not kept here (about 5 MB each); rerun to regenerate them.
+- `comparison/`: histoalign vs PHARAOH vs 10x on 14 shared sections (scorer, per-section results, table, figure).
 
 ## Rerun
 

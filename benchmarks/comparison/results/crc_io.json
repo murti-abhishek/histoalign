@@ -1,0 +1,86 @@
+{
+ "label": "crc_io",
+ "pharaoh": {
+  "corner": {
+   "median_um": 0.3097166550915118,
+   "p90_um": 0.5556882642530581,
+   "n_squares": 861,
+   "n_squares_chance": 7,
+   "systematic_um": 0.24894840010023214
+  },
+  "centre": {
+   "median_um": 0.3686481381370237,
+   "p90_um": 0.6401934706174014,
+   "n_squares": 861,
+   "n_squares_chance": 7,
+   "systematic_um": 0.3319406275553574
+  },
+  "n_matched": 162501,
+  "n_nuclei": 388175,
+  "best": {
+   "median_um": 0.3097166550915118,
+   "p90_um": 0.5556882642530581,
+   "n_squares": 861,
+   "n_squares_chance": 7,
+   "systematic_um": 0.24894840010023214
+  }
+ },
+ "qc_version": 2,
+ "xenium_px_um": 0.2125,
+ "he_mpp": 0.2737729542718462,
+ "pharaoh_vs_10x_um": 0.7974497693303749,
+ "ours_vs_10x_um": 0.6002107482584905,
+ "ours_vs_pharaoh_um": 0.2121783555114152,
+ "histoalign": {
+  "corner": {
+   "median_um": 0.21023348508935374,
+   "p90_um": 0.45356875299381477,
+   "n_squares": 862,
+   "n_squares_chance": 6,
+   "systematic_um": 0.1290956758453688
+  },
+  "centre": {
+   "median_um": 0.37208459020898155,
+   "p90_um": 0.6272769484088527,
+   "n_squares": 862,
+   "n_squares_chance": 6,
+   "systematic_um": 0.3432287251950885
+  },
+  "n_matched": 162675,
+  "n_nuclei": 388175,
+  "best": {
+   "median_um": 0.21023348508935374,
+   "p90_um": 0.45356875299381477,
+   "n_squares": 862,
+   "n_squares_chance": 6,
+   "systematic_um": 0.1290956758453688
+  }
+ },
+ "10x": {
+  "corner": {
+   "median_um": 0.651731112294474,
+   "p90_um": 0.9115807002953246,
+   "n_squares": 861,
+   "n_squares_chance": 6,
+   "systematic_um": 0.5809082788264485
+  },
+  "centre": {
+   "median_um": 0.8794432186171115,
+   "p90_um": 1.1360709981028645,
+   "n_squares": 861,
+   "n_squares_chance": 6,
+   "systematic_um": 0.8177269396266078
+  },
+  "n_matched": 161466,
+  "n_nuclei": 388175,
+  "best": {
+   "median_um": 0.651731112294474,
+   "p90_um": 0.9115807002953246,
+   "n_squares": 861,
+   "n_squares_chance": 6,
+   "systematic_um": 0.5809082788264485
+  }
+ },
+ "seconds": 57,
+ "pharaoh_dataset": "human_crc"
+}
