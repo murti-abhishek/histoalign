@@ -98,13 +98,33 @@ histoalign compare --manual-dir explorer_alignment/ --reference 10x_he_imagealig
 
 ## Benchmarks
 
-[`benchmarks/`](benchmarks/README.md) scores histoalign and 10x's shipped alignment on 33 public Xenium sections (Xenium Onboard Analysis 1.0 to 4.0) with the nucleus check: median of section medians 0.26 µm against 0.63 µm, histoalign lower on 33 of 33.
+Every alignment is scored with the same nucleus check (see [How it works](#how-it-works), step 4) on the same nuclei. Both benchmarks ship the scripts to rerun them; they download only the public 10x data they need.
+
+### histoalign vs 10x, 33 sections
+
+[`benchmarks/`](benchmarks/README.md): 33 public Xenium sections, 15 tissues, human and mouse, Xenium Onboard Analysis 1.0 to 4.0.
+
+| | histoalign | 10x |
+| --- | --- | --- |
+| Median of section medians (µm) | 0.26 | 0.63 |
+| Median of section p90s (µm) | 0.49 | 1.10 |
+| Sections where histoalign is lower | | 33 / 33 |
 
 ![benchmark](benchmarks/benchmark_dumbbell.png)
 
-[`benchmarks/comparison/`](benchmarks/comparison/README.md) adds [PHARAOH](https://github.com/yaosicong1999/PHARAOH)'s published transforms on the 14 sections both benchmarks share: histoalign 0.25 µm, PHARAOH 0.36 µm, 10x 0.55 µm; histoalign lower than each on 13 of 14 (the exceptions are near ties). The yardstick is histoalign's own nucleus check, not PHARAOH's landmark error; see that README for the caveats.
+### histoalign vs PHARAOH vs 10x, 14 shared sections
 
-Both benchmarks ship the scripts to rerun them; they download only the public 10x data they need.
+[`benchmarks/comparison/`](benchmarks/comparison/README.md): [PHARAOH](https://github.com/yaosicong1999/PHARAOH)'s own published transforms (PHARAOH 5.0, not re-run) on the 14 sections that both benchmarks share.
+
+| | histoalign | PHARAOH | 10x |
+| --- | --- | --- | --- |
+| Median of section medians (µm) | 0.25 | 0.36 | 0.55 |
+| Median of section p90s (µm) | 0.48 | 0.64 | 1.02 |
+| Sections where histoalign is lower | | 13 / 14 | 13 / 14 |
+
+![comparison](benchmarks/comparison/comparison_histoalign_pharaoh_10x.png)
+
+The two exceptions are near ties: breast IDC rep 1, where PHARAOH scores 0.616 µm against histoalign's 0.629 µm, and heart, where 10x scores 0.223 µm against 0.226 µm. The yardstick is histoalign's own nucleus check, not PHARAOH's landmark error, and the margin is about 0.1 µm; see [that README](benchmarks/comparison/README.md) for the method and caveats.
 
 ## Tests
 
